@@ -27,13 +27,14 @@ body:
     id: role
     attributes:
       label: Role
-      description: Developers maintain or contribute to a Bioconductor package.
+      description: Leave unchanged keeps the current role. Developers maintain or contribute to a Bioconductor package.
       options:
         - Leave unchanged
         - Bioconductor user
         - Bioconductor developer
+      default: 0
     validations:
-      required: false
+      required: true
   - type: input
     id: city
     attributes:
