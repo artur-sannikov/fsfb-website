@@ -21,19 +21,6 @@ members:
     submitted_by: TuomasBorman
     added: '2026-10-14'
     updated: '2026-10-14'
-  - name: Carrie E. Rivera
-    role: user
-    city: Turku
-    country: Finland
-    lat: 60.4516
-    lon: 22.267
-    title: CEO
-    affiliation: University of Turku
-    github: octocat
-    website: https://example.com
-    submitted_by: artur-sannikov
-    added: '2026-11-29'
-    updated: '2026-11-29'
   - name: Cheryl F. Sanchez
     role: developer
     city: Kemi
