@@ -34,6 +34,17 @@ members:
     submitted_by: artur-sannikov
     added: '2026-11-29'
     updated: '2026-11-29'
+  - name: Cheryl F. Lopez
+    role: developer
+    city: Rovaniemi
+    country: Finland
+    lat: 66.5026
+    lon: 25.7304
+    title: Senior Researcher
+    affiliation: University of Lapland
+    submitted_by: artur-sannikov
+    added: '2026-11-29'
+    updated: '2026-11-29'
   - name: Example Helsinki
     role: developer
     city: Helsinki
