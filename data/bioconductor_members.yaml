@@ -34,13 +34,13 @@ members:
     submitted_by: artur-sannikov
     added: '2026-11-29'
     updated: '2026-11-29'
-  - name: Cheryl F. Lopez
+  - name: Cheryl F. Sanchez
     role: developer
-    city: Rovaniemi
+    city: Kemi
     country: Finland
-    lat: 66.5026
-    lon: 25.7304
-    title: Senior Researcher
+    lat: 65.7333
+    lon: 24.5666
+    title: Doctoral researcher
     affiliation: University of Lapland
     submitted_by: artur-sannikov
     added: '2026-11-29'
