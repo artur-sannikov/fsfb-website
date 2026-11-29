@@ -45,6 +45,17 @@ members:
     submitted_by: artur-sannikov
     added: '2026-11-29'
     updated: '2026-11-29'
+  - name: Edith C. McCormick
+    role: user
+    city: Stockholm
+    country: Sweden
+    lat: 59.3251
+    lon: 18.0711
+    title: Professor
+    affiliation: University of Stockholm
+    submitted_by: artur-sannikov
+    added: '2026-11-29'
+    updated: '2026-11-29'
   - name: Example Helsinki
     role: developer
     city: Helsinki
