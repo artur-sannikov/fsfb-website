@@ -1,11 +1,12 @@
 name: "Bioconductor map: modify my entry"
 description: Update your details on the map of the Finnish Bioconductor community.
-title: "[Bioconductor map] Modify: "
+title: "[Bioconductor map] Modify: <YOUR_NAME>"
 labels: ["bioc-map", "bioc-map: modify"]
 body:
   - type: markdown
     attributes:
       value: |
+        Replace `<YOUR_NAME>` in the issue title with your name or GitHub handle before submitting.
         Fill in only the fields you want to change. Requests from the GitHub user linked to the entry are the easiest to verify.
         All information you give here is **public**.
   - type: input

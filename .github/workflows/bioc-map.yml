@@ -66,29 +66,9 @@ jobs:
           else
             gh issue edit "$ISSUE" --add-label "bioc-map: needs changes" --remove-label "bioc-map: valid"
           fi
-          # Changes made after approval must be approved again. Ignore edits
-          # made by the bot itself, e.g. when it adds the name to the title.
-          if [ "${{ github.event.action }}" = "edited" ] &&
-             [ "${{ github.event.sender.login }}" != "github-actions[bot]" ]; then
+          # Changes made after approval must be approved again
+          if [ "${{ github.event.action }}" = "edited" ]; then
             gh issue edit "$ISSUE" --remove-label approved
-          fi
-
-      - name: Add the name to the issue title
-        if: steps.check.outputs.valid == 'true' && steps.check.outputs.name != ''
-        env:
-          ACTION: ${{ steps.check.outputs.action }}
-          NAME: ${{ steps.check.outputs.name }}
-        run: |
-          case "$ACTION" in
-            add) verb="Add" ;;
-            modify) verb="Modify" ;;
-            remove) verb="Remove" ;;
-            *) exit 0 ;;
-          esac
-          title="[Bioconductor map] $verb: $NAME"
-          current=$(gh issue view "$ISSUE" --json title --jq .title)
-          if [ "$current" != "$title" ]; then
-            gh issue edit "$ISSUE" --title "$title"
           fi
 
   apply:

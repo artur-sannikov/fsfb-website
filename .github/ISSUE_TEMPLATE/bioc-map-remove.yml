@@ -1,11 +1,12 @@
 name: "Bioconductor map: remove me"
 description: Remove yourself from the map of the Finnish Bioconductor community.
-title: "[Bioconductor map] Remove: "
+title: "[Bioconductor map] Remove: <YOUR_NAME>"
 labels: ["bioc-map", "bioc-map: remove"]
 body:
   - type: markdown
     attributes:
       value: |
+        Replace `<YOUR_NAME>` in the issue title with your name or GitHub handle before submitting.
         Sorry to see you go! Requests from the GitHub user linked to the entry are the easiest to verify.
         If you cannot open the issue yourself, email fsfbioinf@gmail.com instead.
   - type: input

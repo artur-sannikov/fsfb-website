@@ -1,12 +1,13 @@
 name: "Bioconductor map: add me"
 description: Add yourself to the map of the Finnish Bioconductor community.
-title: "[Bioconductor map] Add: "
+title: "[Bioconductor map] Add: <YOUR_NAME>"
 labels: ["bioc-map", "bioc-map: add"]
 body:
   - type: markdown
     attributes:
       value: |
         Thanks for joining the [Finnish Bioconductor community map](https://bioinf.fi/pages/communities/bioconductor.html)!
+        Replace `<YOUR_NAME>` in the issue title with your name before submitting.
         Your request is checked automatically and approved by a maintainer, after which you appear on the map.
         All information you give here is **public**.
         Anyone who uses or develops Bioconductor tools is welcome; you do not need to be a member of the Finnish Society for Bioinformatics.
